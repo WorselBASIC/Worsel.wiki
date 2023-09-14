@@ -35,7 +35,8 @@
 ### Section 5C: The BDFL has final responsibility for determining which tests are considered adequate to admit a new models change into the main development branch.
 
 ## Section 6: Execution Platform for Worsel BASIC
-### Section 6A: Any execution engine platform is valid for Worsel BASIC so long said it can pass the same tests ### on that platform for those specified for the core development branch.
-### Section 6B: Said platform is not required to pass any non-core development branches regardless of whether or not they are commonly used by that platform.
-### Section 6C: Any usage of projects presently outside of the core branch shall be at the user's own risk.
+### Section 6A: Any execution engine platform is valid for Worsel BASIC so long said it can pass the same tests on that platform as for those specified for the core definition.
+### Section 6B: Said platform is not required to pass any non-core definition regardless of whether or not they are commonly used by that platform.
+### Section 6C: Any usage of projects presently outside of the core definition shall be at the user's own risk.
+### Section 6D: The BDFL has sole responsibility for determining core definition for any given platform.
 
