@@ -1,6 +1,3 @@
-Welcome to the Worsel wiki!
-
-
 # Worsel BASIC Programming Language Reference by Worsel BASIC Working Group on Facebook
 
 ## Section 1:    Administrative Definitions 
