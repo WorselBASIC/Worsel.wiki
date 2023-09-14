@@ -23,7 +23,7 @@
 
 ## Section 4:  Extending the Syntax and Semantics of Worsel BASIC 
 ### Section 4A: Currently, the ECMA-55 keyword OPTION allows the specification of array indexing to being from either 0 or 1 using the BASE modifier for this keyword.
-### Section 4B: To allow the ability to change the syntax or semantics beyond the ECMA-55 standard, the OPTION statement semantics shall be generalized beyond array base count adjustment, to permit the syntax of OPTION <string expression> [ <expression> ]
+### Section 4B: To allow the ability to change the syntax or semantics beyond the ECMA-55 standard, the OPTION statement semantics shall be generalized beyond array base count adjustment, to permit the syntax of OPTION string-expression  expression
 ### Section 4C: To allow the ability to change the syntax or semantics of Worsel BASIC beyond the ECMA-55 standard, the OPTION statement may appear anywhere within a Worsel BASIC program.
 ### Section 4D:  The Worsel BASIC parser shall require a modifier after the OPTION keyword which conforms to the string literal or string expression syntax as specified by the ECMA-55 standard, for aid in selecting an external module.
 ### Section 4E:  The Worsel BASIC parser must allow but not require an argument after the OPTION modifier which may be any value literal or value expression syntax as specified by the ECME-55 standard, to be passed as a value in adjusting the behavior of an external module as selected through the modifier argument.
