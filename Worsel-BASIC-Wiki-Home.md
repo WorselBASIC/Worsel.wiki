@@ -28,3 +28,14 @@
 ### Section 4D:  The Worsel BASIC parser shall require a modifier after the OPTION keyword which conforms to the string literal or string expression syntax as specified by the ECMA-55 standard, for aid in selecting an external module.
 ### Section 4E:  The Worsel BASIC parser must allow but not require an argument after the OPTION modifier which may be any value literal or value expression syntax as specified by the ECME-55 standard, to be passed as a value in adjusting the behavior of an external module as selected through the modifier argument.
 ### Section 4F:  The syntax and semantics of the Worsel BASIC parser shall be permitted to change the rules of parsing the rest of program input immediate as a result of customized behavior as a result of an imported library.  This is the avenue by the language modifications and supersets to Minimal Basic as defined by ECMA-55 shall occur.
+
+## Section 5: Modelling the Syntax and Semantics of Worsel BASIC
+### Section 5A: Worsel BASIC shall use Python as the specification language to model the limits of behavior for any contemplated parsing and execution tools.
+### Section 5B: The models shall use boundary condition tests composed with rigor at least as strict as DO-178B standards for embedded systems software. The BDFL shall provide guidance on this and other relevant standards.
+### Section 5C: The BDFL has final responsibility for determining which tests are considered adequate to admit a new models change into the main development branch.
+
+## Section 6: Execution Platform for Worsel BASIC
+### Section 6A: Any execution engine platform is valid for Worsel BASIC so long said it can pass the same tests ### on that platform for those specified for the core development branch.
+### Section 6B: Said platform is not required to pass any non-core development branches regardless of whether or not they are commonly used by that platform.
+### Section 6C: Any usage of projects presently outside of the core branch shall be at the user's own risk.
+
