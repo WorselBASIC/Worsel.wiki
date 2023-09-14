@@ -1,5 +1,6 @@
 Welcome to the Worsel wiki!
 
+```
 = Worsel BASIC Programming Language Reference by Worsel BASIC Working Group on Facebook
 
 == Section 1:    Administrative Definitions 
@@ -17,3 +18,4 @@ Welcome to the Worsel wiki!
 === Section 2C:   The BDFL may hold votes to determine popularity of language features, but these votes shall be considered advisory to the BDFL's decision on implementing Worsel.
 === Section 2D:   While living, only the BDFL has the ability to decide the successor BDFL.
 === Section 2E:   If no BDFL is appointed at time of death, the owner of Facebook, Mark Zuckerman, shall decide who succeeds as BDFL.
+```
