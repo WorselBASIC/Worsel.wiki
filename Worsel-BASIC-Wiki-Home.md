@@ -52,3 +52,12 @@
 ### Section 7J: LET shall be made flexible enough to assign values to and from the left and right hand sides of hardware (memory, IO, serial) variables so as to make the introduction of non-standard functions PEEK and POKE unnecessary. 
 ### Section 7K:  Outside said environment: OPTION SCOPE, OPTION FUNCTION, OPTION FOR, OPTION DO, OPTION WHILE, OPTION STRING, OPTION ARRAY, and OPTION VARIABLES shall be considered as implicitly read by the program at start up, before executing the first actual line of code.  The programmer need not mention these in code.
 
+## Section 8:  Summary of Bare-Metal Statements Supported.
+### Section 8A:  OPTION A B:  Where A represents the name of an import library, and B represents the library's version level.  A library, when imported, shall modify the run-time model of the Worsel BASIC process currently under execution to immediately support the imported feature.
+### Section 8B:  END:  Sentinel to denote end of program.  Run time behavior upon encountering this sentinel shall be platform dependent. 
+### Section 8C: STOP: Halt program. Run time behavior upon encountering this sentinel shall be platform dependent. 
+### Section 8D: LET X = V, where X is a variable and V is the result of an expression.  In bare-metal environments, LET has an expanded use for reading hardware or assigning values to hardware.
+### Section 8E: [ ON X ] GO TO A, ... Z : Standard computed GO GO. If ON X is not present, then X takes the value of zero.
+### Section 8F: IF A [THEN B] [ELSE C]:  where A is an expression evaluating to zero for false or non-zero for true, with B and C being statement blocks.
+### Section 8G: REM: where everything between REM and the start of the next line shall be disregarded during execution.  In bare-metal environments, the memory address of the starting location of the code shall be placed in address pointer variable Z& to make it less difficult to utilize REM statements for data storage.
+
