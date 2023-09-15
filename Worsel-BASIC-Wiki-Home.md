@@ -57,7 +57,7 @@
 ### Section 8B:  END:  Sentinel to denote end of program.  Run time behavior upon encountering this sentinel shall be platform dependent. 
 ### Section 8C: STOP: Halt program. Run time behavior upon encountering this sentinel shall be platform dependent. 
 ### Section 8D: LET X = V, where X is a variable and V is the result of an expression.  In bare-metal environments, LET has an expanded use for reading hardware or assigning values to hardware.
-### Section 8E: [ ON X ] GO TO A, ... Z : Standard computed GO GO. If ON X is not present, then X takes the value of zero.
+### Section 8E: [ ON X ] GO TO A, ... Z : Standard computed GO TO. If ON X is not present, then X takes the value of zero.
 ### Section 8F: IF A [THEN B] [ELSE C]:  where A is an expression evaluating to zero for false or non-zero for true, with B and C being statement blocks.
-### Section 8G: REM: where everything between REM and the start of the next line shall be disregarded during execution.  In bare-metal environments, the memory address of the starting location of the code shall be placed in address pointer variable Z& to make it less difficult to utilize REM statements for data storage.
+### Section 8G: REM: where everything between REM and the start of the next line shall be disregarded during execution.  In bare-metal environments, the memory address of the starting location of the code shall be placed in address pointer variable Z& to make it less difficult to utilize REM statements for binary data storage.
 
