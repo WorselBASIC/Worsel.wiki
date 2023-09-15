@@ -40,3 +40,14 @@
 ### Section 6C: Any usage of projects presently outside of the core definition shall be at the user's own risk.
 ### Section 6D: The BDFL has sole responsibility for determining core definition for any given platform.
 
+## Section 7:  Bare-Metal Feature Definition of Worsel BASIC
+### Section 7B: When Worsel BASIC executes in a bare metal environment, any feature beyond what is essential for that environment must first be imported by the OPTION statement before use.
+### Section 7C: In said environment, Worsel BASIC code shall operate only in main scope without the GO SUB or RETURN statements, without additional support via the OPTION SCOPE statement 
+### Section 7D: In said environment, Worsel BASIC code shall operate without support of the DEF statements, without additional support via the OPTION FUNCTION statement 
+### Section 7E: In said environment, Worsel BASIC code shall operate only in the ECMA-55 supported 8-bit character set without additional support via some OPTION statement.
+### Section 7F: In said environment, Worsel BASIC code shall not support iteration other than using GO TO without additional support via the OPTION FOR, OPTION DO, or OPTION WHILE statements.
+### Section 7G: In said environment, Worsel BASIC code shall not support string variables or related operations without additional support via the OPTION STRING statement.
+### Section 7H: In said environment, Worsel BASIC code shall not support arrays or related operations without additional support via the OPTION ARRAY statement. 
+### Section 7I:  In said environment, Worsel BASIC code shall not support more than 26 general purpose variables denoted as upper case A through Z, no more than 26 memory mapped pointers denoted as upper case A& - Z&, no more than 26 I/O port pointers denoted as upper case A% - Z%, and no more than 26 serial port devices denoted as upper case A@ - Z@; without additional support via the OPTION VARIABLES statement.
+### Section 7J:  Outside said environment: OPTION SCOPE, OPTION FUNCTION, OPTION FOR, OPTION DO, OPTION WHILE, OPTION STRING, OPTION ARRAY, and OPTION VARIABLES shall be considered as implicitly read by the program at start up, before executing the first actual line of code.  The programmer need not mention these in code.
+
